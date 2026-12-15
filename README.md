@@ -32,7 +32,7 @@ A curated portfolio of engineering projects, technical learning and applied anal
 
 **Analysis and tools:** Design-Expert (DoE/RSM/ANOVA), Microsoft Excel, introductory DWSIM, Python fundamentals (currently learning).
 
-See the [skills and development matrix](docs/skills-and-development.md) for proficiency context and the learning roadmap.
+See the [professional background](docs/professional-background.md) for education, industrial exposure, leadership and affiliations, and the [skills and development matrix](docs/skills-and-development.md) for proficiency context and the learning roadmap.
 
 ## Repository map
 
