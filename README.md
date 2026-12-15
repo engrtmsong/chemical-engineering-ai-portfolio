@@ -1,63 +1,72 @@
-# Chemical Engineering + AI Portfolio
+# Abdullahi Mohammed | Chemical Engineering Portfolio
 
-A practical learning portfolio documenting my development in Python, data science, machine learning, and their applications to Chemical Engineering.
+**Chemical Engineer | Process & Production Engineering | Process Optimisation**
 
-## About this portfolio
+A curated portfolio of engineering projects, technical learning and applied analysis aligned with my academic background and supervised industrial experience. My interests include process engineering, plant operations, process design, production quality and the responsible use of data and computational tools in engineering.
 
-I am a Chemical Engineering graduate building practical programming and AI skills to support process engineering, plant operations, process analysis, and industrial problem-solving.
+[LinkedIn](https://www.linkedin.com/in/mohammed-abdullahi-a48a272a5) · [GitHub Profile](https://github.com/engrtmsong) · [Contact](mailto:abdullahimohammed9026@gmail.com)
 
-This repository records my learning journey through lessons, exercises, small projects, and technical notes. Materials will be added as I complete and review them.
+---
 
-## Learning objectives
+## Professional snapshot
 
-- Build a sound foundation in Python programming.
-- Learn data handling and visualisation with NumPy, Pandas, and Matplotlib.
-- Understand core machine-learning concepts and responsible model evaluation.
-- Apply programming and machine learning to relevant Chemical Engineering problems.
-- Develop a clear, reproducible portfolio of practical work.
+- **B.Eng. Chemical Engineering**, Modibbo Adama University, Yola — Second Class Upper, CGPA **4.43/5.00**, top 3% of department.
+- **ND Chemical Engineering**, Federal Polytechnic Mubi — Distinction, CGPA **3.78/4.00**.
+- **Industrial exposure:** coatings production and laboratory quality checks at Accurate Chemicals; DCS monitoring and plant inspections at Ashaka Cement; physicochemical water-quality testing at Adamawa State Water Board.
+- **Engineering project work:** process design and material balances for an academic 100 TPD sodium bicarbonate plant; DoE/RSM optimisation of soap production from desert date seed oil; emulsion paint formulation from locally sourced materials.
 
-## Learning roadmap
+## Portfolio highlights
 
-| Stage | Focus | Status |
+| Area | Work | Evidence / status |
 |---|---|---|
-| 01 | Python fundamentals | In progress |
-| 02 | NumPy and Pandas | Planned |
-| 03 | Data visualisation | Planned |
-| 04 | Machine learning fundamentals | Planned |
-| 05 | Chemical Engineering applications | Planned |
+| Process design | [100 TPD sodium bicarbonate plant](projects/01-sodium-bicarbonate-plant/README.md) | Academic design project; PFD, balances across 9 units, sizing of 12+ equipment items, techno-economic assessment |
+| Research & optimisation | [Soap production from desert date seed oil](projects/02-soap-optimisation/README.md) | Undergraduate research; 15-run CCD, Design-Expert, RSM |
+| Product development | [Emulsion paint formulation](projects/03-emulsion-paint/README.md) | ND project; local raw materials and product-property checks |
+| Programming | [Python fundamentals](01-python-fundamentals/README.md) | Learning in progress; engineering examples and exercises |
 
-## Repository structure
+## Technical capabilities
+
+**Chemical engineering:** material and energy balances, process flow diagrams, process design, equipment sizing, heat and mass transfer, techno-economic analysis.
+
+**Operations and quality:** process monitoring, supervised DCS exposure, plant inspections, production support, laboratory quality checks, water-quality testing, technical documentation and process-safety awareness.
+
+**Analysis and tools:** Design-Expert (DoE/RSM/ANOVA), Microsoft Excel, introductory DWSIM, Python fundamentals (currently learning).
+
+See the [skills and development matrix](docs/skills-and-development.md) for proficiency context and the learning roadmap.
+
+## Repository map
 
 ```text
-01-python-fundamentals/
-  README.md
-  lesson-01-introduction.py
-  exercises/
-    exercise-01-mass-recovery.py
-02-numpy-and-pandas/
-03-data-visualisation/
-04-machine-learning/
-05-chemical-engineering-projects/
-resources/
+.
+├── 01-python-fundamentals/
+│   ├── README.md
+│   ├── lesson-01-introduction.py
+│   └── exercises/
+├── projects/
+│   ├── 01-sodium-bicarbonate-plant/
+│   ├── 02-soap-optimisation/
+│   └── 03-emulsion-paint/
+├── docs/
+│   ├── skills-and-development.md
+│   └── github-profile-readme-draft.md
+└── README.md
 ```
 
-## Tools
+## How to read this portfolio
 
-- Python
-- Google Colab
-- Git and GitHub
-- NumPy, Pandas, Matplotlib, and Scikit-learn (as introduced in the learning roadmap)
+Each project page explains its context, scope, methods, reported outcomes and limitations. Academic projects are identified as academic work; industrial experience is described as supervised exposure or support, not independent engineering authority. Learning exercises and illustrative calculations are not plant operating data.
 
-## Engineering approach
+## Current development
 
-Examples in this repository are educational exercises unless explicitly identified otherwise. Simulated or illustrative data must not be interpreted as operating-plant data. Engineering calculations should state their assumptions, units, and limitations.
+I am building programming and data-analysis capability to complement my Chemical Engineering foundation. The next stages are Python, NumPy/Pandas, data visualisation, introductory machine learning and carefully scoped engineering case studies. Progress will be reflected here as work is completed and checked.
 
-## Progress
+## Contact
 
-The first learning module is **Python Fundamentals — Lesson 01: Introduction to Python for Chemical Engineers**.
+For process engineering, production operations, research, technical learning and early-career opportunities:
 
-More lessons and projects will be documented here as they are completed.
+- LinkedIn: https://www.linkedin.com/in/mohammed-abdullahi-a48a272a5
+- Email: abdullahimohammed9026@gmail.com
 
-## Connect
+---
 
-GitHub: [@engrtmsong](https://github.com/engrtmsong)
+*This portfolio is a living record. Claims and project figures are based on my CV and academic project records; additional technical reports, calculations or datasets will be added when they are ready for public sharing.*
