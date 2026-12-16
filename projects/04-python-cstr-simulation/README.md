@@ -11,6 +11,19 @@ Simulate how the concentration of a single reactant changes with time in a perfe
 
 This is an illustrative learning model, not a validated plant model, equipment design or operating recommendation.
 
+## Model workflow
+
+```mermaid
+flowchart TD
+    A[Define reactor and feed parameters] --> B[Set initial concentration and time step]
+    B --> C[Evaluate dynamic CSTR material balance]
+    C --> D[Integrate using forward Euler method]
+    D --> E[Generate concentration versus time profile]
+    E --> F[Calculate analytical steady-state concentration]
+    F --> G[Compare numerical and analytical results]
+    G --> H[Interpret residence time and reaction effects]
+```
+
 ## Governing equation
 
 For species A:
