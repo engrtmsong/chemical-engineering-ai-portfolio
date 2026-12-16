@@ -9,6 +9,24 @@
 
 This research investigated soap production using oil extracted from *Balanites aegyptiaca* (desert date) seeds and applied design of experiments (DoE) and response surface methodology (RSM) to study and optimise selected formulation and process variables.
 
+## Research workflow
+
+The diagram summarises the research stages. It is a workflow illustration, not a substitute for the experimental procedure or complete thesis.
+
+```mermaid
+flowchart TD
+    A[Desert date seed preparation] --> B[Oil extraction]
+    B --> C[Oil characterisation]
+    C --> D[Select formulation and process factors]
+    D --> E[15-run central composite design]
+    E --> F[Soap production experiments]
+    F --> G[Measure response variables]
+    G --> H[Fit response surface model]
+    H --> I[ANOVA and model diagnostics]
+    I --> J[Identify model optimum]
+    J --> K[Experimental confirmation]
+```
+
 ## Reported experimental results
 
 - Seed-oil extraction yield: **45.4%**.
@@ -38,7 +56,7 @@ This research investigated soap production using oil extracted from *Balanites a
 
 This is undergraduate research. The figures above are transcribed from my CV and should be read in the context of the original thesis methods, experimental conditions and analytical procedures. The portfolio page does not claim industrial-scale validation or commercial production.
 
-The full thesis, model diagnostics, response plots and experimental dataset can be added after checking that the materials are accurate and appropriate to publish.
+The full thesis, model diagnostics, response plots and experimental dataset can be added after checking that the materials are accurate and appropriate to publish. No synthetic demonstration data in the companion coding repository should be confused with the original experimental observations.
 
 ## Relevance to my development
 
